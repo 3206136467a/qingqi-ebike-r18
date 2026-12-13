@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "0.5.1",
-  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.5.1-r18/qingqi-ebike-r18.apk",
-  "notes": "修复订单结束后后台仍在取定位：停定位时同时注销还车临时定位流；新增每60秒服务器订单复核，在其他客户端还车后也会自动停止定位。",
-  "sha256": "AABBD382D1FD2577E10846B25EC989FC303A25C35C075D08AB9A37A2FBA0504A"
+  "versionCode": 18,
+  "versionName": "0.5.2",
+  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.5.2-r18/qingqi-ebike-r18.apk",
+  "notes": "按 0.4.1 基座补齐已完成订单标记：服务器确认订单结束后写入 completed_order，同一订单永久不再启动定位；停定位同时注销还车临时定位流。",
+  "sha256": "0FE6F52F626974C612D3806D9B0E61796312012DF00D678442FF7F904C9592F0"
 }
