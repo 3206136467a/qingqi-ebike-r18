@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "0.4.3",
-  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.4.3-r18/qingqi-ebike-r18.apk",
-  "notes": "1. 我的订单改用官方 user.order.all 接口，显示真实骑行订单并按时间刷新\n2. 内置检查更新与通知\n3. 修复首页下半屏空白\n4. 签到页支持使用当前登录账号",
-  "sha256": "018D31F5B41162346FD09D43F5D64A8CC4AEA9E003B6E8AD53CB393310940DA6"
+  "versionCode": 10,
+  "versionName": "0.4.4",
+  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.4.4-r18/qingqi-ebike-r18.apk",
+  "notes": "更新下载使用固定缓存文件，并在下载前清理旧包，避免更新缓存累积。订单页使用官方 user.order.all 接口。",
+  "sha256": "0DD81394ED5250CAF38576054690C93F593EE19E2F1F2A835462609151A2ADA3"
 }
