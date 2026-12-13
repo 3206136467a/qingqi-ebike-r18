@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "0.4.6",
-  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.4.6-r18/qingqi-ebike-r18.apk",
-  "notes": "修复内置更新系统安装器唤起；下载前清理旧更新包并校验 SHA-256。订单页使用官方 user.order.all 接口。",
-  "sha256": "CCC00C3760CB5625FC10F6D1DB3ACB24F559406D77453C978C6394ED105F9775"
+  "versionCode": 13,
+  "versionName": "0.4.7",
+  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.4.7-r18/qingqi-ebike-r18.apk",
+  "notes": "启用 Android useEmbeddedDex，尝试减少安装后 DEX 优化副本占用；更新 APK 使用固定缓存并校验 SHA-256。",
+  "sha256": "73566AB9C428058B17AA4C98829B8E16ED38FEC1B56EBC6AFFDBC608C3321519"
 }
