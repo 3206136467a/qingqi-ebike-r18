@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "0.4.8",
-  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.4.8-r18/qingqi-ebike-r18.apk",
-  "notes": "骑行前8分钟定位低频采样（3分钟/5米），之后恢复正常采样（2秒/0米）；订单完成、账号变化或权限失效时同步停止后台定位。还车精确定位标准保持不变。",
-  "sha256": "71729E9F73AB20083A4E2124A7B2F7BD1C6E593383ADE807022E2CCCA6D31007"
+  "versionCode": 15,
+  "versionName": "0.4.9",
+  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.4.9-r18/qingqi-ebike-r18.apk",
+  "notes": "修复更新 APK 缓存清理：启动时和安装器返回后删除更新缓存，并清理旧版本外部更新目录。",
+  "sha256": "16ABF0D31A7C79EF6B08A4577DA36FF3F4A85CEEEA54BE3D7E2268B6E115134B"
 }
