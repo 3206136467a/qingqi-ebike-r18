@@ -1,7 +1,7 @@
 {
-  "versionCode": 48,
-  "versionName": "0.9.0",
-  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.9.0-r18/qingqi-ebike-r18.apk",
-  "notes": "恢复 DEX 不压缩，安装后应用大小从 58.5MB 回到约 24MB。更新包清理保留。",
-  "sha256": "D04BC398368603363EB58A61ED9243C56D06B4DE438A568279402D1573EBF03D"
+  "versionCode": 49,
+  "versionName": "0.9.1",
+  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.9.1-r18/qingqi-ebike-r18.apk",
+  "notes": "手机号登录页原生重写，移除 Compose/yukonga/materialkolor。DEX 21MB 降至 6.5MB，安装后约 7MB。登录接口与校验逻辑不变。",
+  "sha256": "C9D51A77F9F6B3D710850393E4467B4A4F022866843B9683FE9B5542E3FAB5E4"
 }
