@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "0.8.1",
-  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.8.1-r18/qingqi-ebike-r18.apk",
-  "notes": "自动签到移入每日签到页面：可选时间、开关自动、错过时间打开即补签。修复检查更新，清单支持双源读取。",
-  "sha256": "679B639830B076AFE728214845E534FA12E416C93942816B97AF0ECA2FC81A8C"
+  "versionCode": 39,
+  "versionName": "0.8.2",
+  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.8.2-r18/qingqi-ebike-r18.apk",
+  "notes": "精简版：删除未使用的语言资源、仅保留 arm64 库、移除 7874 个未使用类（Compose 等）。体积 26.62MB 降至 17.39MB，功能不变。",
+  "sha256": "B211980740CE2BFD81541056453516822D8F86802413BC51372FA1B30BE30124"
 }
