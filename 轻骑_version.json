@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "0.5.4",
-  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.5.4-r18/qingqi-ebike-r18.apk",
-  "notes": "修复停止定位失效：服务重建时也能落盘暂停标记；服务重启检查 completed_order；注销监听失败时置位阻断回调；停止时对残留上下文强制全量注销。",
-  "sha256": "54B0A539379270E0000A4DAFF6C5FFA2E499127D487714CFB0FEA121F55A4D81"
+  "versionCode": 38,
+  "versionName": "0.8.1",
+  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.8.1-r18/qingqi-ebike-r18.apk",
+  "notes": "自动签到移入每日签到页面：可选时间、开关自动、错过时间打开即补签。修复检查更新，清单支持双源读取。",
+  "sha256": "679B639830B076AFE728214845E534FA12E416C93942816B97AF0ECA2FC81A8C"
 }
