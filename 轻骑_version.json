@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "0.8.2",
-  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.8.2-r18/qingqi-ebike-r18.apk",
-  "notes": "精简版：删除未使用的语言资源、仅保留 arm64 库、移除 7874 个未使用类（Compose 等）。体积 26.62MB 降至 17.39MB，功能不变。",
-  "sha256": "B211980740CE2BFD81541056453516822D8F86802413BC51372FA1B30BE30124"
+  "versionCode": 41,
+  "versionName": "0.8.4",
+  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.8.4-r18/qingqi-ebike-r18.apk",
+  "notes": "修复手机号登录闪退（补回协程服务实现类）。保持精简：18.23MB。",
+  "sha256": "7974F8AE3F2ABE96C8D4C56C63BBAEB9162757AAE95370375D063987148FCEC3"
 }
