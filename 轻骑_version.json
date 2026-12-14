@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "0.9.1",
-  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.9.1-r18/qingqi-ebike-r18.apk",
-  "notes": "手机号登录页原生重写，移除 Compose/yukonga/materialkolor。DEX 21MB 降至 6.5MB，安装后约 7MB。登录接口与校验逻辑不变。",
-  "sha256": "C9D51A77F9F6B3D710850393E4467B4A4F022866843B9683FE9B5542E3FAB5E4"
+  "versionCode": 50,
+  "versionName": "0.9.2",
+  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.9.2-r18/qingqi-ebike-r18.apk",
+  "notes": "修复发送验证码时的线程崩溃；补回按当前位置自动填写城市与行政区编码。",
+  "sha256": "27E8AC6BD85617C5F20BAAC11119C2EAA2F55B7C641C4CF1EC9C4DD9409562F3"
 }
