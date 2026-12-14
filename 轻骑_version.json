@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "0.8.6",
-  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.8.6-r18/qingqi-ebike-r18.apk",
-  "notes": "修复订单与签到读不到手机号登录会话：改为通过 SessionStore 读取加密存储的真实登录态。",
-  "sha256": "CE2DAA26DADF271FFF8E799CCDEE1C125FBCC652E81C62C44FF2932587661C69"
+  "versionCode": 45,
+  "versionName": "0.8.7",
+  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.8.7-r18/qingqi-ebike-r18.apk",
+  "notes": "检查更新与下载改走国内镜像，无需代理。清单 5 个源自动切换，APK 下载 4 个前缀逐个重试。",
+  "sha256": "D6AE2C930F683849EEE2DC6BDF91BF051C176461BEA944291A76C7A5F0503507"
 }
