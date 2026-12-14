@@ -1,7 +1,7 @@
 {
-  "versionCode": 45,
-  "versionName": "0.8.7",
-  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.8.7-r18/qingqi-ebike-r18.apk",
-  "notes": "检查更新与下载改走国内镜像，无需代理。清单 5 个源自动切换，APK 下载 4 个前缀逐个重试。",
-  "sha256": "D6AE2C930F683849EEE2DC6BDF91BF051C176461BEA944291A76C7A5F0503507"
+  "versionCode": 46,
+  "versionName": "0.8.8",
+  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.8.8-r18/qingqi-ebike-r18.apk",
+  "notes": "安装包 22.26MB 降至 8.53MB。更新下载的 APK 安装后自动删除，首页回到前台也会清理残留缓存。",
+  "sha256": "7E585612F28687E7FE07921FDA7F3A9D9BBAC03617CBFA610200F15E90217176"
 }
