@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "0.8.9",
-  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.8.9-r18/qingqi-ebike-r18.apk",
-  "notes": "修复安装失败(-124)：resources.arsc 必须未压缩对齐。体积 9.02MB，功能与登录页完整。",
-  "sha256": "FFEBC16144BFDCB1C0FFD33A7570AA3F9694B1F38734585D5F6AA5B218ACF774"
+  "versionCode": 48,
+  "versionName": "0.9.0",
+  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.9.0-r18/qingqi-ebike-r18.apk",
+  "notes": "恢复 DEX 不压缩，安装后应用大小从 58.5MB 回到约 24MB。更新包清理保留。",
+  "sha256": "D04BC398368603363EB58A61ED9243C56D06B4DE438A568279402D1573EBF03D"
 }
