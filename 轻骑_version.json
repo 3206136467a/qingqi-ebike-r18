@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "0.8.5",
-  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.8.5-r18/qingqi-ebike-r18.apk",
-  "notes": "修复手机号登录闪退（$lambda 类被误删）。安全精简，悬空引用 0，体积 22.26MB。",
-  "sha256": "5290DEE631D817BBD7DC1FD208A6DB72C39BC395E48B318419265E9D7608EDEC"
+  "versionCode": 44,
+  "versionName": "0.8.6",
+  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.8.6-r18/qingqi-ebike-r18.apk",
+  "notes": "修复订单与签到读不到手机号登录会话：改为通过 SessionStore 读取加密存储的真实登录态。",
+  "sha256": "CE2DAA26DADF271FFF8E799CCDEE1C125FBCC652E81C62C44FF2932587661C69"
 }
