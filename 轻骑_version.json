@@ -1,7 +1,7 @@
 {
-  "versionCode": 52,
-  "versionName": "0.9.4",
-  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.9.4-r18/qingqi-ebike-r18.apk",
-  "notes": "框架重构：移除未用框架类与启动初始化器，DEX 合并为 2 个，清理任务节流。体积 8.06MB → 4.63MB。",
-  "sha256": "601BC15FD90BCF60243B4ED4E61446B6D07C172A12A90FDDF4E2CA84F365A177"
+  "versionCode": 53,
+  "versionName": "0.9.5",
+  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.9.5-r18/qingqi-ebike-r18.apk",
+  "notes": "登录页新增「恢复定位」按钮与使用说明；功能类合并进主 DEX，单 DEX 更流畅。",
+  "sha256": "B0D8CD4B966091E2C3E94088B21904D10C1EEF721232B607B510CD8684735D79"
 }
