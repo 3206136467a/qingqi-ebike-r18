@@ -1,7 +1,7 @@
 {
-  "versionCode": 51,
-  "versionName": "0.9.3",
-  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.9.3-r18/qingqi-ebike-r18.apk",
-  "notes": "性能优化：清理改后台线程、签到判定加节流缓存、去掉每帧创建日期对象、签到等待从 6 秒改为短轮询。",
-  "sha256": "23207BB56DF2B170D39040EB7C1C59BCC9F82E513F70ACC6865C47E0CAD0896E"
+  "versionCode": 52,
+  "versionName": "0.9.4",
+  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.9.4-r18/qingqi-ebike-r18.apk",
+  "notes": "框架重构：移除未用框架类与启动初始化器，DEX 合并为 2 个，清理任务节流。体积 8.06MB → 4.63MB。",
+  "sha256": "601BC15FD90BCF60243B4ED4E61446B6D07C172A12A90FDDF4E2CA84F365A177"
 }
