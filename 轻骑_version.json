@@ -1,7 +1,7 @@
 {
-  "versionCode": 53,
-  "versionName": "0.9.5",
-  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.9.5-r18/qingqi-ebike-r18.apk",
-  "notes": "登录页新增「恢复定位」按钮与使用说明；功能类合并进主 DEX，单 DEX 更流畅。",
-  "sha256": "B0D8CD4B966091E2C3E94088B21904D10C1EEF721232B607B510CD8684735D79"
+  "versionCode": 54,
+  "versionName": "0.9.6",
+  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.9.6-r18/qingqi-ebike-r18.apk",
+  "notes": "修复检查更新：点击立即在首页事件记录输出，镜像并行加载，直接复用清单下载，下载显示进度与日志。",
+  "sha256": "4BD7B28A60EB66F02427219DA741CD30EFB25E3021E6F0AE89CBCC9D664D4A74"
 }
