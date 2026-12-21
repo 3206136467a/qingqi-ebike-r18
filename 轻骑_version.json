@@ -1,7 +1,7 @@
 {
-  "versionCode": 54,
-  "versionName": "0.9.6",
-  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.9.6-r18/qingqi-ebike-r18.apk",
-  "notes": "修复检查更新：点击立即在首页事件记录输出，镜像并行加载，直接复用清单下载，下载显示进度与日志。",
-  "sha256": "4BD7B28A60EB66F02427219DA741CD30EFB25E3021E6F0AE89CBCC9D664D4A74"
+  "versionCode": 55,
+  "versionName": "0.9.7",
+  "url": "https://github.com/3206136467a/qingqi-ebike-r18/releases/download/v0.9.7-r18/qingqi-ebike-r18.apk",
+  "notes": "主页新增「扫码开锁」按钮：位于进入助力车下方，同尺寸同配色，点击直接打开摄像头，扫码后自动调用原开锁流程。",
+  "sha256": "575A17E88476FA50DEC41C8F0335DD3E2D0243C947249EB4D4238A2814BF0268"
 }
